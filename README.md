@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Creche da Vovó
 
-## Getting Started
+Landing page de um projeto social de Barbalha (CE) que acolhe idosos e apoia pessoas em tratamento contra o câncer.
 
-First, run the development server:
+## Sobre
+
+O site apresenta o trabalho voluntário do projeto e convida pessoas, empresas, paróquias e escolas a apoiar. Seções da página:
+
+| Seção | Conteúdo |
+|---|---|
+| Início | Apresentação do projeto |
+| Sobre | História e propósito da Creche da Vovó |
+| Oficinas | Artesanato, colagem, ímãs com material reciclado e outras atividades de convivência |
+| Atividades | Visitas mensais à oncologia, acompanhamento domiciliar e distribuição de cestas básicas e fraldas |
+| Como apoiar | Doações de material e apoio às famílias em tratamento |
+| Contato | Formas de contato e botão flutuante de WhatsApp |
+
+## Tecnologias
+
+Next.js · React · TypeScript · Tailwind CSS · shadcn/ui · Framer Motion · Lucide
+
+## Como executar
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abra [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Estrutura
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+app/
+  page.tsx                 página única, montada por seções
+  components/landing/      Header, Hero, Sobre, Oficinas, Atividades, Como apoiar, Contato, Rodapé, WhatsApp
+  components/ui/           botão e animação de entrada
+public/images/             fotos das atividades do projeto
+```
 
-## Learn More
+## Autor
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Isaac Oliveira — [github.com/Isaacolii](https://github.com/Isaacolii)
